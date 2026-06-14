@@ -1,0 +1,7 @@
+id=NERZyPatch
+name=NERZyPatch
+version=v1.0.0
+versionCode=100
+author=NERZyPatch
+description=A Zygisk module for APatch
+updateJson=

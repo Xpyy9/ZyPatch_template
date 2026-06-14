@@ -1,0 +1,12 @@
+[
+    {
+        "directory": "/Users/xpyy/Desktop/Code/NERZyPatch",
+        "command": "/Users/xpyy/Library/Android/sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-linux-android35 -std=c++20 -fno-exceptions -fno-rtti -I/Users/xpyy/Desktop/Code/NERZyPatch/app/src/main/cpp -I/Users/xpyy/Desktop/Code/NERZyPatch/app/src/main/cpp/external/libxdl/include -I/Users/xpyy/Library/Android/sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include -I/Users/xpyy/Library/Android/sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android -Wall -Wextra -O2 -fPIC -c /Users/xpyy/Desktop/Code/NERZyPatch/app/src/main/cpp/nerZy_patch.cpp",
+        "file": "app/src/main/cpp/nerZy_patch.cpp"
+    },
+    {
+        "directory": "/Users/xpyy/Desktop/Code/NERZyPatch",
+        "command": "/Users/xpyy/Library/Android/sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang --target=aarch64-linux-android35 -I/Users/xpyy/Desktop/Code/NERZyPatch/app/src/main/cpp/external/libxdl/include -I/Users/xpyy/Library/Android/sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include -I/Users/xpyy/Library/Android/sdk/ndk/29.0.14206865/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/aarch64-linux-android -Wall -Wextra -O2 -fPIC -c /Users/xpyy/Desktop/Code/NERZyPatch/app/src/main/cpp/external/libxdl/source/xdl.c",
+        "file": "app/src/main/cpp/external/libxdl/source/xdl.c"
+    }
+]

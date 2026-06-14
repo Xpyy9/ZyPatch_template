@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+*.apk
+*.aab
+*.dex
+*.class
+
+# Native build
+.cxx/
+.obj/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Module output
+module/zygisk/
+*.zip
+.vscode
+.claude
