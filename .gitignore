@@ -28,3 +28,5 @@ module/zygisk/
 *.zip
 .vscode
 .claude
+
+*.o

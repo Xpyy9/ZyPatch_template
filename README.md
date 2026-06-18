@@ -1,3 +1,2 @@
-# NERZyPatch
+# Zygisk plugin coding init template
 
-A Zygisk module use with APatch DNKPM.
